@@ -1,0 +1,6 @@
+{
+  "name": "Patang",
+  "description": "A fast, joyful rooftop kite-cutting arcade game set over golden-hour skies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
